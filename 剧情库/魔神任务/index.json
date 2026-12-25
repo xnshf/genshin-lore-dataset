@@ -1,0 +1,1364 @@
+{
+  "category": "archon_quests",
+  "count": 47,
+  "excluded_count": 4,
+  "quests": [
+    {
+      "type": "archon_quest",
+      "doc_id": "01",
+      "timeline_order": 1,
+      "chapter": "序章",
+      "act": "第一幕",
+      "title": "捕风的异乡人",
+      "region": "蒙德",
+      "version": "1.0",
+      "quest_count": 11,
+      "characters": [
+        "安柏",
+        "凯亚",
+        "丽莎"
+      ],
+      "key_npcs": [],
+      "file": "序章/01-魔神任务-捕风的异乡人.md",
+      "dialogue_lines": 103,
+      "char_count": 5909
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "02",
+      "timeline_order": 2,
+      "chapter": "序章",
+      "act": "第二幕",
+      "title": "为了没有眼泪的明天",
+      "region": "蒙德",
+      "version": "1.0",
+      "quest_count": 15,
+      "characters": [
+        "温迪",
+        "迪卢克",
+        "琴",
+        "丽莎"
+      ],
+      "key_npcs": [
+        "歌特琳德",
+        "安娜斯塔西娅"
+      ],
+      "file": "序章/02-魔神任务-为了没有眼泪的明天.md",
+      "dialogue_lines": 583,
+      "char_count": 20887
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "03",
+      "timeline_order": 3,
+      "chapter": "序章",
+      "act": "第三幕",
+      "title": "巨龙与自由之歌",
+      "region": "蒙德",
+      "version": "1.0",
+      "quest_count": 8,
+      "characters": [
+        "温迪",
+        "琴",
+        "迪卢克",
+        "芭芭拉"
+      ],
+      "key_npcs": [],
+      "file": "序章/03-魔神任务-巨龙与自由之歌.md",
+      "dialogue_lines": 165,
+      "char_count": 7036
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "04",
+      "timeline_order": 4,
+      "chapter": "第一章",
+      "act": "第一幕",
+      "title": "浮世浮生千岩间",
+      "region": "璃月",
+      "version": "1.0",
+      "quest_count": 6,
+      "characters": [
+        "达达利亚"
+      ],
+      "key_npcs": [
+        "削月筑阳真君",
+        "李丁",
+        "观海"
+      ],
+      "file": "第一章/04-魔神任务-浮世浮生千岩间.md",
+      "dialogue_lines": 111,
+      "char_count": 5548
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "05",
+      "timeline_order": 5,
+      "chapter": "第一章",
+      "act": "第二幕",
+      "title": "辞行久远之躯",
+      "region": "璃月",
+      "version": "1.0",
+      "quest_count": 7,
+      "characters": [
+        "钟离",
+        "达达利亚"
+      ],
+      "key_npcs": [
+        "萍姥姥",
+        "石头",
+        "博来",
+        "阿大",
+        "阿二",
+        "阿三",
+        "阿山婆",
+        "叶卡捷琳娜",
+        "田铁嘴"
+      ],
+      "file": "第一章/05-魔神任务-辞行久远之躯.md",
+      "dialogue_lines": 344,
+      "char_count": 13749
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "06",
+      "timeline_order": 6,
+      "chapter": "第一章",
+      "act": "第三幕",
+      "title": "迫近的客星",
+      "region": "璃月",
+      "version": "1.1",
+      "quest_count": 6,
+      "characters": [
+        "钟离",
+        "刻晴",
+        "甘雨",
+        "达达利亚",
+        "凝光",
+        "魈"
+      ],
+      "key_npcs": [
+        "萍姥姥",
+        "菲利克斯",
+        "削月筑阳真君",
+        "孟丹",
+        "留云借风真君",
+        "理水叠山真君",
+        "畅畅",
+        "星稀"
+      ],
+      "file": "第一章/06-魔神任务-迫近的客星.md",
+      "dialogue_lines": 497,
+      "char_count": 18642
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "07",
+      "timeline_order": 7,
+      "chapter": "第一章",
+      "act": "第四幕",
+      "title": "我们终将重逢",
+      "region": "璃月",
+      "version": "1.4",
+      "quest_count": 4,
+      "characters": [
+        "甘雨"
+      ],
+      "key_npcs": [
+        "戴因斯雷布",
+        "岚姐",
+        "深渊使徒"
+      ],
+      "file": "第一章/07-魔神任务-我们终将重逢.md",
+      "dialogue_lines": 456,
+      "char_count": 17360
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "08",
+      "timeline_order": 8,
+      "chapter": "第二章",
+      "act": "序幕",
+      "title": "振袖秋风问红叶",
+      "region": "璃月",
+      "version": "1.6",
+      "quest_count": 3,
+      "characters": [
+        "北斗",
+        "枫原万叶"
+      ],
+      "key_npcs": [
+        "竺子",
+        "戎世",
+        "珠函",
+        "云叔"
+      ],
+      "file": "第二章/08-魔神任务-振袖秋风问红叶.md",
+      "dialogue_lines": 204,
+      "char_count": 8153
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "09",
+      "timeline_order": 9,
+      "chapter": "第二章",
+      "act": "第一幕",
+      "title": "不动鸣神，恒常乐土",
+      "region": "稻妻",
+      "version": "2.0",
+      "quest_count": 8,
+      "characters": [
+        "托马",
+        "北斗"
+      ],
+      "key_npcs": [
+        "柊千里",
+        "柊慎介",
+        "纯也",
+        "新之丞",
+        "健三郎",
+        "凯瑟琳",
+        "海龙",
+        "荫山",
+        "大森",
+        "菜菜子",
+        "百合华"
+      ],
+      "file": "第二章/09-魔神任务-不动鸣神，恒常乐土.md",
+      "dialogue_lines": 372,
+      "char_count": 14329
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "10",
+      "timeline_order": 10,
+      "chapter": "第二章",
+      "act": "第二幕",
+      "title": "无念无想，泡影断灭",
+      "region": "稻妻",
+      "version": "2.0",
+      "quest_count": 2,
+      "characters": [
+        "五郎",
+        "神里绫华",
+        "托马"
+      ],
+      "key_npcs": [
+        "哲平",
+        "德田",
+        "治一郎",
+        "将司"
+      ],
+      "file": "第二章/10-魔神任务-无念无想，泡影断灭.md",
+      "dialogue_lines": 156,
+      "char_count": 6886
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "11",
+      "timeline_order": 11,
+      "chapter": "第二章",
+      "act": "第三幕",
+      "title": "千手百眼，天下人间",
+      "region": "稻妻",
+      "version": "2.1",
+      "quest_count": 9,
+      "characters": [
+        "八重神子",
+        "珊瑚宫心海",
+        "流浪者",
+        "神里绫华",
+        "托马",
+        "九条裟罗",
+        "五郎",
+        "早柚"
+      ],
+      "key_npcs": [
+        "哲平",
+        "大久保大介",
+        "殿中监指示"
+      ],
+      "file": "第二章/11-魔神任务-千手百眼，天下人间.md",
+      "dialogue_lines": 498,
+      "char_count": 20609
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "48",
+      "timeline_order": 12,
+      "chapter": "间章",
+      "act": "第一幕",
+      "title": "风起鹤归",
+      "region": "璃月",
+      "version": "2.4",
+      "quest_count": 4,
+      "characters": [
+        "凝光",
+        "行秋",
+        "申鹤",
+        "北斗",
+        "云堇"
+      ],
+      "key_npcs": [
+        "百闻",
+        "昌贵",
+        "阿旭"
+      ],
+      "file": "间章/48-魔神任务-风起鹤归.md",
+      "dialogue_lines": 144,
+      "char_count": 6544
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "12",
+      "timeline_order": 13,
+      "chapter": "第二章",
+      "act": "第四幕",
+      "title": "回响渊底的安魂曲",
+      "region": "层岩巨渊",
+      "version": "2.6",
+      "quest_count": 4,
+      "characters": [],
+      "key_npcs": [
+        "戴因斯雷布",
+        "玥辉",
+        "深渊使徒",
+        "凯瑟琳"
+      ],
+      "file": "第二章/12-魔神任务-回响渊底的安魂曲.md",
+      "dialogue_lines": 278,
+      "char_count": 11154
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "49",
+      "timeline_order": 14,
+      "chapter": "间章",
+      "act": "第二幕",
+      "title": "危途疑踪",
+      "region": "层岩巨渊",
+      "version": "2.7",
+      "quest_count": 5,
+      "characters": [
+        "荒泷一斗",
+        "烟绯",
+        "夜兰",
+        "久岐忍",
+        "魈"
+      ],
+      "key_npcs": [
+        "阿丑"
+      ],
+      "file": "间章/49-魔神任务-危途疑踪.md",
+      "dialogue_lines": 814,
+      "char_count": 27206
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "13",
+      "timeline_order": 15,
+      "chapter": "第三章",
+      "act": "第一幕",
+      "title": "穿越烟帷与暗林",
+      "region": "须弥",
+      "version": "3.0",
+      "quest_count": 7,
+      "characters": [
+        "柯莱",
+        "提纳里",
+        "艾尔海森"
+      ],
+      "key_npcs": [
+        "鲁哈维",
+        "帕纳",
+        "艾拉姆",
+        "库达里"
+      ],
+      "file": "第三章/13-魔神任务-穿越烟帷与暗林.md",
+      "dialogue_lines": 384,
+      "char_count": 17066
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "14",
+      "timeline_order": 16,
+      "chapter": "第三章",
+      "act": "第二幕",
+      "title": "千朵玫瑰带来的黎明",
+      "region": "须弥",
+      "version": "3.0",
+      "quest_count": 8,
+      "characters": [
+        "纳西妲",
+        "迪希雅"
+      ],
+      "key_npcs": [
+        "毗伽尔",
+        "迪娜泽黛",
+        "齐米亚"
+      ],
+      "file": "第三章/14-魔神任务-千朵玫瑰带来的黎明.md",
+      "dialogue_lines": 356,
+      "char_count": 15231
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "15",
+      "timeline_order": 17,
+      "chapter": "第三章",
+      "act": "第三幕",
+      "title": "迷梦与空幻与欺骗",
+      "region": "须弥",
+      "version": "3.1",
+      "quest_count": 3,
+      "characters": [
+        "纳西妲",
+        "艾尔海森",
+        "柯莱"
+      ],
+      "key_npcs": [
+        "娜比雅",
+        "凯瑟琳 纳西妲",
+        "塔什芬"
+      ],
+      "file": "第三章/15-魔神任务-迷梦与空幻与欺骗.md",
+      "dialogue_lines": 213,
+      "char_count": 9255
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "16",
+      "timeline_order": 18,
+      "chapter": "第三章",
+      "act": "第四幕",
+      "title": "赤土之王与三朝圣者",
+      "region": "须弥",
+      "version": "3.1",
+      "quest_count": 3,
+      "characters": [
+        "艾尔海森",
+        "赛诺",
+        "迪希雅",
+        "坎蒂丝"
+      ],
+      "key_npcs": [
+        "夏妮",
+        "沙坎",
+        "伊萨克",
+        "马坎",
+        "杰巴里"
+      ],
+      "file": "第三章/16-魔神任务-赤土之王与三朝圣者.md",
+      "dialogue_lines": 284,
+      "char_count": 10428
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "17",
+      "timeline_order": 19,
+      "chapter": "第三章",
+      "act": "第五幕",
+      "title": "虚空鼓动，劫火高扬",
+      "region": "须弥",
+      "version": "3.2",
+      "quest_count": 5,
+      "characters": [
+        "提纳里",
+        "迪希雅",
+        "艾尔海森",
+        "流浪者",
+        "纳西妲",
+        "赛诺",
+        "柯莱",
+        "坎蒂丝",
+        "妮露"
+      ],
+      "key_npcs": [
+        "阿扎尔",
+        "「博士」",
+        "维拉夫"
+      ],
+      "file": "第三章/17-魔神任务-虚空鼓动，劫火高扬.md",
+      "dialogue_lines": 640,
+      "char_count": 23845
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "50",
+      "timeline_order": 20,
+      "chapter": "间章",
+      "act": "第三幕",
+      "title": "倾落伽蓝",
+      "region": "须弥",
+      "version": "3.3",
+      "quest_count": 4,
+      "characters": [
+        "流浪者",
+        "纳西妲"
+      ],
+      "key_npcs": [
+        "天目十五",
+        "泽田",
+        "亚卡巴"
+      ],
+      "file": "间章/50-魔神任务-倾落伽蓝.md",
+      "dialogue_lines": 202,
+      "char_count": 8641
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "18",
+      "timeline_order": 21,
+      "chapter": "第三章",
+      "act": "第六幕",
+      "title": "卡利贝尔",
+      "region": "须弥",
+      "version": "3.5",
+      "quest_count": 4,
+      "characters": [],
+      "key_npcs": [
+        "埃德",
+        "卡利贝尔",
+        "马斯鲁尔"
+      ],
+      "file": "第三章/18-魔神任务-卡利贝尔.md",
+      "dialogue_lines": 261,
+      "char_count": 9710
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "19",
+      "timeline_order": 22,
+      "chapter": "第四章",
+      "act": "第一幕",
+      "title": "白露与黑潮的序诗",
+      "region": "枫丹",
+      "version": "4.0",
+      "quest_count": 3,
+      "characters": [
+        "林尼",
+        "迪希雅",
+        "菲米尼",
+        "琳妮特"
+      ],
+      "key_npcs": [
+        "埃斯蒙德",
+        "薇娜",
+        "安托万"
+      ],
+      "file": "第四章/19-魔神任务-白露与黑潮的序诗.md",
+      "dialogue_lines": 172,
+      "char_count": 7487
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "20",
+      "timeline_order": 23,
+      "chapter": "第四章",
+      "act": "第二幕",
+      "title": "仿若无因飘落的轻雨",
+      "region": "枫丹",
+      "version": "4.0",
+      "quest_count": 3,
+      "characters": [
+        "娜维娅",
+        "那维莱特",
+        "克洛琳德",
+        "芙宁娜",
+        "达达利亚"
+      ],
+      "key_npcs": [
+        "迈勒斯",
+        "玛塞勒",
+        "纯水精灵？",
+        "科拉莉",
+        "西尔弗",
+        "阿黛尔",
+        "塞德娜"
+      ],
+      "file": "第四章/20-魔神任务-仿若无因飘落的轻雨.md",
+      "dialogue_lines": 753,
+      "char_count": 29033
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "21",
+      "timeline_order": 24,
+      "chapter": "第四章",
+      "act": "第三幕",
+      "title": "向深水中的晨星",
+      "region": "枫丹",
+      "version": "4.1",
+      "quest_count": 4,
+      "characters": [
+        "莱欧斯利",
+        "那维莱特",
+        "林尼",
+        "阿蕾奇诺",
+        "芙宁娜",
+        "希格雯",
+        "琳妮特"
+      ],
+      "key_npcs": [
+        "迪肯",
+        "维多克",
+        "格兰维尔",
+        "普里耶",
+        "亚历克塞",
+        "科林斯",
+        "莱奥尼德",
+        "菲尔汀",
+        "韦尔赛",
+        "伊莎朵"
+      ],
+      "file": "第四章/21-魔神任务-向深水中的晨星.md",
+      "dialogue_lines": 663,
+      "char_count": 27119
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "22",
+      "timeline_order": 25,
+      "chapter": "第四章",
+      "act": "第四幕",
+      "title": "谕示胎动的终焉之刻",
+      "region": "枫丹",
+      "version": "4.1",
+      "quest_count": 5,
+      "characters": [
+        "莱欧斯利",
+        "林尼",
+        "希格雯",
+        "菲米尼",
+        "琳妮特",
+        "克洛琳德"
+      ],
+      "key_npcs": [
+        "露尔薇",
+        "帕维耶",
+        "库斯图",
+        "朱里厄",
+        "拉韦兰",
+        "表情狰狞的犯人"
+      ],
+      "file": "第四章/22-魔神任务-谕示胎动的终焉之刻.md",
+      "dialogue_lines": 824,
+      "char_count": 32048
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "23",
+      "timeline_order": 26,
+      "chapter": "第四章",
+      "act": "第五幕",
+      "title": "罪人舞步旋",
+      "region": "枫丹",
+      "version": "4.2",
+      "quest_count": 6,
+      "characters": [
+        "芙宁娜",
+        "那维莱特",
+        "娜维娅",
+        "莫娜",
+        "夏洛蒂",
+        "克洛琳德",
+        "莱欧斯利",
+        "林尼",
+        "希格雯",
+        "琳妮特",
+        "菲米尼"
+      ],
+      "key_npcs": [
+        "芙卡洛斯",
+        "迈勒斯",
+        "镜中人",
+        "伊莎朵",
+        "西尔弗",
+        "塞德娜",
+        "瑞尔维安",
+        "魔女N"
+      ],
+      "file": "第四章/23-魔神任务-罪人舞步旋.md",
+      "dialogue_lines": 1001,
+      "char_count": 40481
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "24",
+      "timeline_order": 27,
+      "chapter": "第四章",
+      "act": "第六幕",
+      "title": "睡前故事",
+      "region": "须弥",
+      "version": "4.7",
+      "quest_count": 3,
+      "characters": [],
+      "key_npcs": [
+        "戴因斯雷布",
+        "巴兰",
+        "凯瑟琳"
+      ],
+      "file": "第四章/24-魔神任务-睡前故事.md",
+      "dialogue_lines": 203,
+      "char_count": 8606
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "25",
+      "timeline_order": 28,
+      "chapter": "第五章",
+      "act": "第一幕",
+      "title": "荣花与炎日之途",
+      "region": "纳塔",
+      "version": "5.0",
+      "quest_count": 3,
+      "characters": [
+        "玛拉妮",
+        "芙宁娜",
+        "夏洛蒂",
+        "娜维娅",
+        "克洛琳德"
+      ],
+      "key_npcs": [
+        "阿伽娅",
+        "希库埃鲁",
+        "马洛考",
+        "阿米娜"
+      ],
+      "file": "第五章/25-魔神任务-荣花与炎日之途.md",
+      "dialogue_lines": 179,
+      "char_count": 7533
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "26",
+      "timeline_order": 29,
+      "chapter": "第五章",
+      "act": "第二幕",
+      "title": "黑石湮落白石下",
+      "region": "纳塔",
+      "version": "5.0",
+      "quest_count": 5,
+      "characters": [
+        "玛薇卡",
+        "玛拉妮",
+        "恰斯卡",
+        "卡齐娜",
+        "基尼奇",
+        "伊安珊"
+      ],
+      "key_npcs": [
+        "葵可",
+        "瓦伊纳",
+        "穆尔科",
+        "特佩潘",
+        "阿伽娅",
+        "伊妮",
+        "特诺切",
+        "图尼娜",
+        "恩托提亚",
+        "夏芙米娅"
+      ],
+      "file": "第五章/26-魔神任务-黑石湮落白石下.md",
+      "dialogue_lines": 564,
+      "char_count": 22219
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "27",
+      "timeline_order": 30,
+      "chapter": "第五章",
+      "act": "第三幕",
+      "title": "镜与谜烟的彼方",
+      "region": "纳塔",
+      "version": "5.1",
+      "quest_count": 3,
+      "characters": [
+        "茜特菈莉",
+        "希诺宁",
+        "卡齐娜",
+        "基尼奇"
+      ],
+      "key_npcs": [
+        "凯瑟琳"
+      ],
+      "file": "第五章/27-魔神任务-镜与谜烟的彼方.md",
+      "dialogue_lines": 331,
+      "char_count": 13706
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "30",
+      "timeline_order": 33,
+      "chapter": "第五章",
+      "act": "第五幕",
+      "title": "炽烈的还魂诗",
+      "region": "纳塔",
+      "version": "5.3",
+      "quest_count": 5,
+      "characters": [
+        "玛薇卡",
+        "玛拉妮",
+        "卡齐娜",
+        "基尼奇",
+        "希诺宁",
+        "伊安珊",
+        "茜特菈莉",
+        "欧洛伦",
+        "恰斯卡"
+      ],
+      "key_npcs": [
+        "阿米娜",
+        "阿乔"
+      ],
+      "file": "第五章/30-魔神任务-炽烈的还魂诗.md",
+      "dialogue_lines": 312,
+      "char_count": 12773
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "51",
+      "timeline_order": 34,
+      "chapter": "间章",
+      "act": "第四幕",
+      "title": "悖理",
+      "region": "蒙德",
+      "version": "5.6",
+      "quest_count": 3,
+      "characters": [
+        "凯亚",
+        "阿贝多"
+      ],
+      "key_npcs": [
+        "小杜林",
+        "唐娜",
+        "凯瑟琳",
+        "麦尔斯",
+        "贝雅特丽奇"
+      ],
+      "file": "间章/51-魔神任务-悖理.md",
+      "dialogue_lines": 109,
+      "char_count": 4887
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "31",
+      "timeline_order": 35,
+      "chapter": "第五章",
+      "act": "第六幕",
+      "title": "你存在的时空",
+      "region": "纳塔",
+      "version": "5.7",
+      "quest_count": 3,
+      "characters": [
+        "伊安珊",
+        "玛薇卡",
+        "茜特菈莉"
+      ],
+      "key_npcs": [
+        "戴因斯雷布",
+        "哈登",
+        "蒂莱尔",
+        "深渊浸礼者"
+      ],
+      "file": "第五章/31-魔神任务-你存在的时空.md",
+      "dialogue_lines": 471,
+      "char_count": 18372
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "32",
+      "timeline_order": 36,
+      "chapter": "空月之歌",
+      "act": "序奏",
+      "title": "归途",
+      "region": "挪德卡莱",
+      "version": "5.8",
+      "quest_count": 3,
+      "characters": [
+        "恰斯卡",
+        "伊涅芙",
+        "伊法",
+        "希诺宁",
+        "爱诺"
+      ],
+      "key_npcs": [
+        "爱莱妲",
+        "「花烛与风羽的司巫」",
+        "小机器人",
+        "柯梯米",
+        "咔库库",
+        "娅特兰",
+        "卡帕可"
+      ],
+      "file": "空月之歌/32-魔神任务-归途.md",
+      "dialogue_lines": 150,
+      "char_count": 5851
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "33",
+      "timeline_order": 37,
+      "chapter": "空月之歌",
+      "act": "第一幕",
+      "title": "雪浪与苍林之舞",
+      "region": "挪德卡莱",
+      "version": "月之一",
+      "quest_count": 3,
+      "characters": [
+        "雅珂达",
+        "伊涅芙",
+        "哥伦比娅",
+        "菈乌玛",
+        "玛拉妮",
+        "卡齐娜",
+        "基尼奇"
+      ],
+      "key_npcs": [
+        "努昂诺塔"
+      ],
+      "file": "空月之歌/33-魔神任务-雪浪与苍林之舞.md",
+      "dialogue_lines": 382,
+      "char_count": 13813
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "34",
+      "timeline_order": 38,
+      "chapter": "空月之歌",
+      "act": "第二幕",
+      "title": "尘与灯的挽歌",
+      "region": "挪德卡莱",
+      "version": "月之一",
+      "quest_count": 5,
+      "characters": [
+        "哥伦比娅",
+        "菲林斯",
+        "菈乌玛",
+        "奈芙尔",
+        "爱诺",
+        "雅珂达",
+        "伊涅芙"
+      ],
+      "key_npcs": [
+        "「猎月人」",
+        "索西",
+        "乌尔霍"
+      ],
+      "file": "空月之歌/34-魔神任务-尘与灯的挽歌.md",
+      "dialogue_lines": 589,
+      "char_count": 22135
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "35",
+      "timeline_order": 39,
+      "chapter": "空月之歌",
+      "act": "第三幕",
+      "title": "不存在的国土",
+      "region": "挪德卡莱",
+      "version": "月之二",
+      "quest_count": 3,
+      "characters": [
+        "桑多涅",
+        "奈芙尔",
+        "雅珂达",
+        "菲林斯",
+        "菈乌玛",
+        "哥伦比娅",
+        "多莉",
+        "爱诺",
+        "伊涅芙"
+      ],
+      "key_npcs": [
+        "「猎月人」"
+      ],
+      "file": "空月之歌/35-魔神任务-不存在的国土.md",
+      "dialogue_lines": 217,
+      "char_count": 9805
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "36",
+      "timeline_order": 40,
+      "chapter": "空月之歌",
+      "act": "第四幕",
+      "title": "回望湮灭的月光",
+      "region": "挪德卡莱",
+      "version": "月之二",
+      "quest_count": 3,
+      "characters": [
+        "奈芙尔",
+        "法尔伽",
+        "菈乌玛",
+        "菲林斯",
+        "多莉",
+        "哥伦比娅",
+        "阿贝多",
+        "雅珂达",
+        "杜林",
+        "阿蕾奇诺",
+        "伊涅芙",
+        "爱诺"
+      ],
+      "key_npcs": [
+        "戴因斯雷布",
+        "信件内容",
+        "阿里夫",
+        "梅涅托",
+        "教令官",
+        "辛努海",
+        "一封手写信",
+        "卡塔扬"
+      ],
+      "file": "空月之歌/36-魔神任务-回望湮灭的月光.md",
+      "dialogue_lines": 722,
+      "char_count": 28751
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "39",
+      "timeline_order": 43,
+      "chapter": "空月之歌",
+      "act": "第七幕",
+      "title": "如果在冬夜，一个旅人",
+      "region": "挪德卡莱",
+      "version": "月之四",
+      "quest_count": 3,
+      "characters": [
+        "哥伦比娅",
+        "奈芙尔",
+        "菲林斯",
+        "桑多涅",
+        "菈乌玛",
+        "阿蕾奇诺",
+        "法尔伽",
+        "叶洛亚",
+        "阿贝多",
+        "尼可",
+        "雅珂达",
+        "伊涅芙",
+        "爱诺",
+        "杜林",
+        "多莉"
+      ],
+      "key_npcs": [
+        "「博士」",
+        "捷塔纳什",
+        "格迪米纳什",
+        "芭比洛斯"
+      ],
+      "file": "空月之歌/39-魔神任务-如果在冬夜，一个旅人.md",
+      "dialogue_lines": 801,
+      "char_count": 30249
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "40",
+      "timeline_order": 44,
+      "chapter": "空月之歌",
+      "act": "第八幕",
+      "title": "真实之月",
+      "region": "挪德卡莱",
+      "version": "月之四",
+      "quest_count": 3,
+      "characters": [
+        "哥伦比娅",
+        "桑多涅",
+        "流浪者",
+        "奈芙尔",
+        "尼可",
+        "菈乌玛",
+        "阿贝多",
+        "阿蕾奇诺",
+        "菲林斯",
+        "杜林",
+        "雅珂达",
+        "法尔伽"
+      ],
+      "key_npcs": [
+        "卡侬",
+        "桑娜妲",
+        "「猎月人」",
+        "索琳蒂丝",
+        "艾莉亚"
+      ],
+      "file": "空月之歌/40-魔神任务-真实之月.md",
+      "dialogue_lines": 770,
+      "char_count": 27761
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "41",
+      "timeline_order": 45,
+      "chapter": "空月之歌",
+      "act": "第九幕",
+      "title": "身土坏空，五蕴识转",
+      "region": "挪德卡莱",
+      "version": "月之七",
+      "quest_count": 3,
+      "characters": [
+        "尼可",
+        "柯莱",
+        "奈芙尔",
+        "卡维",
+        "赛诺",
+        "提纳里",
+        "珐露珊",
+        "艾尔海森",
+        "赛索斯",
+        "迪希雅",
+        "雅珂达"
+      ],
+      "key_npcs": [
+        "纳菲斯",
+        "菲尔纳斯",
+        "阿尔肯迪",
+        "婕德",
+        "赛索斯 巡林官",
+        "拜拉祖里",
+        "鲁西德",
+        "鲁克沙 三十人团掌旗官"
+      ],
+      "file": "空月之歌/41-魔神任务-身土坏空，五蕴识转.md",
+      "dialogue_lines": 349,
+      "char_count": 14612
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "42",
+      "timeline_order": 46,
+      "chapter": "空月之歌",
+      "act": "第十幕",
+      "title": "虚空劫灰往世书",
+      "region": "挪德卡莱",
+      "version": "月之七",
+      "quest_count": 4,
+      "characters": [
+        "纳西妲",
+        "柯莱",
+        "卡维",
+        "艾尔海森",
+        "多莉",
+        "赛诺",
+        "提纳里",
+        "尼可",
+        "奈芙尔",
+        "玛薇卡",
+        "赛索斯",
+        "流浪者",
+        "珐露珊",
+        "迪希雅",
+        "坎蒂丝",
+        "莱依拉",
+        "砂糖",
+        "阿贝多",
+        "安柏"
+      ],
+      "key_npcs": [
+        "利露帕尔",
+        "赫里沙夫",
+        "纳菲斯",
+        "图特",
+        "卡塔扬"
+      ],
+      "file": "空月之歌/42-魔神任务-虚空劫灰往世书（系列任务）.md",
+      "dialogue_lines": 528,
+      "char_count": 21109
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "43",
+      "timeline_order": 47,
+      "chapter": "第七章",
+      "act": "第一幕",
+      "title": "无神怜爱的雪国",
+      "region": "至冬",
+      "version": "7.0",
+      "quest_count": 4,
+      "characters": [
+        "桑多涅",
+        "沃雅妮莎",
+        "达达利亚",
+        "奥黛塔",
+        "哥伦比娅"
+      ],
+      "key_npcs": [
+        "阿罗夏",
+        "「灰眸」",
+        "米提亚",
+        "波隆斯基",
+        "希什金",
+        "「公鸡」",
+        "米洛诺娃",
+        "尤扎宁",
+        "蕾布宁娜",
+        "「富人」",
+        "卢涅娃",
+        "布尔采夫"
+      ],
+      "file": "第七章/43-魔神任务-无神怜爱的雪国.md",
+      "dialogue_lines": 1653,
+      "char_count": 67644
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "44",
+      "timeline_order": 48,
+      "chapter": "第七章",
+      "act": "第二幕",
+      "title": "死魂灵的夜曲",
+      "region": "至冬",
+      "version": "7.0",
+      "quest_count": 5,
+      "characters": [
+        "奥黛塔",
+        "沃雅妮莎",
+        "阿蕾奇诺",
+        "达达利亚"
+      ],
+      "key_npcs": [
+        "米提亚",
+        "楚古诺夫",
+        "瓦列里",
+        "冬妮娅",
+        "若娜瓦",
+        "阿罗夏",
+        "施拉姆",
+        "库里什",
+        "「女士」",
+        "莱帕娜",
+        "「冬妮娅」",
+        "索布列娃"
+      ],
+      "file": "第七章/44-魔神任务-死魂灵的夜曲（系列任务）.md",
+      "dialogue_lines": 1942,
+      "char_count": 86749
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "45",
+      "timeline_order": 49,
+      "chapter": "第七章",
+      "act": "第三幕",
+      "title": "白夜似梦初醒",
+      "region": "至冬",
+      "version": "7.1",
+      "quest_count": 3,
+      "characters": [
+        "薇斯纳",
+        "奥黛塔",
+        "沃雅妮莎",
+        "达达利亚",
+        "桑多涅",
+        "林尼",
+        "琳妮特",
+        "菲米尼",
+        "温迪"
+      ],
+      "key_npcs": [
+        "安娜丝塔夏",
+        "达妮卡",
+        "「富人」",
+        "阿罗夏",
+        "莱茵多特",
+        "阿瓦扎",
+        "「丑角」",
+        "米提亚",
+        "纳贝里士",
+        "卡尔波夫",
+        "佩夫佐娃",
+        "若娜瓦"
+      ],
+      "file": "第七章/45-魔神任务-白夜似梦初醒.md",
+      "dialogue_lines": 1052,
+      "char_count": 48322
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "46",
+      "timeline_order": 50,
+      "chapter": "第七章",
+      "act": "第四幕",
+      "title": "往冥府的安魂歌",
+      "region": "至冬",
+      "version": "7.1",
+      "quest_count": 3,
+      "characters": [
+        "阿蕾奇诺",
+        "桑多涅",
+        "达达利亚",
+        "沃雅妮莎"
+      ],
+      "key_npcs": [
+        "「丑角」",
+        "莱茵多特",
+        "海洛塔帝",
+        "安娜丝塔夏",
+        "若娜瓦",
+        "戴因斯雷布",
+        "米提亚",
+        "艾弗提尔维特",
+        "「公鸡」",
+        "「富人」",
+        "纳贝里士",
+        "达妮卡"
+      ],
+      "file": "第七章/46-魔神任务-往冥府的安魂歌.md",
+      "dialogue_lines": 925,
+      "char_count": 43260
+    },
+    {
+      "type": "archon_quest",
+      "doc_id": "47",
+      "timeline_order": 51,
+      "chapter": "第七章",
+      "act": "第五幕",
+      "title": "坏灭肇始之时",
+      "region": "至冬",
+      "version": "7.2",
+      "quest_count": 2,
+      "characters": [
+        "玛薇卡",
+        "纳西妲",
+        "薇斯纳",
+        "提纳里",
+        "尼可",
+        "凝光",
+        "那维莱特",
+        "达达利亚",
+        "赛诺",
+        "珊瑚宫心海",
+        "温迪",
+        "桑多涅",
+        "阿蕾奇诺",
+        "夜兰",
+        "夏洛蒂",
+        "九条裟罗",
+        "闲云",
+        "五郎",
+        "塔利雅",
+        "恰斯卡",
+        "法尔伽",
+        "北斗",
+        "雷电将军",
+        "安柏",
+        "玛拉妮",
+        "希格雯",
+        "兹白"
+      ],
+      "key_npcs": [
+        "艾莉丝",
+        "安娜丝塔夏",
+        "「丑角」",
+        "「光之镜」",
+        "「富人」",
+        "米提亚",
+        "温斯泽"
+      ],
+      "file": "第七章/47-魔神任务-坏灭肇始之时.md",
+      "dialogue_lines": 502,
+      "char_count": 20478
+    }
+  ]
+}
