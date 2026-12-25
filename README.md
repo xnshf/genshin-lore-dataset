@@ -2,40 +2,37 @@
 
 一份面向阅读、检索与 AI Agent / RAG 接入的《原神》公开中文文本参考数据集，整理自正式服已公开的社区 Wiki 文本，省去重复爬取与基础清洗成本。
 
-> 本仓库采取**渐进式发布**：仅收录经过核验、格式统一的确定性数据模块，后续逐步补充其余已校对内容。
+> 本仓库采取**渐进式发布**：仅收录经过核验、格式统一的确定性数据模块，后续逐步补充其余已校对内容。版本变更详见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 当前已收录内容
 
 ```text
 .
 ├── README.md
+├── CHANGELOG.md
 ├── LICENSE
 └── 角色档案/
     └── <角色名>/
-        └── 人物故事.json    # 首批上线：119 名角色的完整人物故事（JSON）
+        ├── 基础档案.json    # 119 名角色的核心属性与简介
+        ├── 人物故事.json    # 119 名角色的完整人物故事（952 篇）
+        ├── 语音语料.json    # 119 名角色的好感与战斗语音（8,605 条）
+        └── 生日邮件.json    # 112 名角色的历年生日邮件与附件（455 封）
 ```
 
 ## 数据格式说明
 
 本项目采用 **JSON + Markdown 混合格式**，兼顾程序解析与人类/Agent 阅读：
 
-- **结构化条目（JSON）**：UTF-8（无 BOM）、LF 换行、2 空格缩进。以 `角色档案/<角色名>/人物故事.json` 为例，包含轻量分类字段 `kind`（`detail` 角色详细 / `story` 角色故事1~5 / `special` 角色专属物件 / `power` 神之眼·神之心·月之轮等力量来源 / `extra` 额外收录）：
-  ```json
-  {
-    "character": "雷电将军",
-    "category": "character_stories",
-    "count": 8,
-    "stories": [
-      {
-        "order": 1,
-        "kind": "detail",
-        "title": "角色详细",
-        "content": "..."
-      }
-    ]
-  }
-  ```
+- **结构化条目（JSON）**：统一使用 UTF-8（无 BOM）、`LF` 换行、2 空格缩进。
+  - `基础档案.json`：包含 `character`、`category`、核心字段（`name` / `title` / `constellation` / `birthday` / `affiliation` / `region` / `element` / `weapon` / `description`）及可选 `extra`。
+  - `人物故事.json`：包含 `stories` 数组，每项含 `order`、`kind`（`detail` / `story` / `special` / `power` / `extra`）、`title`、`content`。
+  - `语音语料.json`：包含 `voices` 数组，每项含 `order`、`group`、`title`、`text`。
+  - `生日邮件.json`：包含 `birthday`（`MM-DD`）与 `mails` 数组，每封邮件含 `year`、`date`（`YYYY-MM-DD`）、`sender`、`title`、`content`、`attachments`（`name` + `count`）。
 - **长叙事与分支对话（Markdown，后续分批上线）**：传说任务、魔神任务、版本活动及世界观资料将保留清晰可读的 Markdown 结构。
+
+## 打包下载
+
+每个版本均在 [GitHub Releases](https://github.com/xnshf/genshin-lore-dataset/releases) 提供 `.7z` 与 `.zip` 两种格式的完整确定性数据压缩包，可直接下载使用。
 
 ---
 
