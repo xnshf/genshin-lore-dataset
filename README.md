@@ -18,9 +18,12 @@
 │       ├── 语音语料.json    # 119 名角色的好感与战斗语音（8,605 条）
 │       └── 生日邮件.json    # 112 名角色的历年生日邮件与附件（455 封）
 └── 剧情库/
-    └── 魔神任务/
-        ├── index.json       # 47 篇已核验魔神任务的元数据与时间线总索引
-        └── <章节>/*.md      # 带 YAML Frontmatter 的完整魔神任务剧情 Markdown
+    ├── 魔神任务/
+    │   ├── index.json       # 47 篇已核验魔神任务的元数据与时间线总索引
+    │   └── <章节>/*.md      # 带 YAML Frontmatter 的完整魔神任务剧情 Markdown
+    └── 版本活动/
+        ├── index.json       # 42 篇已核验版本活动的元数据与时间线总索引
+        └── <大版本>/*.md    # 带 YAML Frontmatter 的活动剧情正文 + 配套角色与梗概
 ```
 
 ## 数据格式说明
@@ -33,8 +36,9 @@
   - `语音语料.json`：包含 `voices` 数组，每项含 `order`、`group`、`title`、`text`。
   - `生日邮件.json`：包含 `birthday`（`MM-DD`）与 `mails` 数组，每封邮件含 `year`、`date`（`YYYY-MM-DD`）、`sender`、`title`、`content`、`attachments`（`name` + `count`）。
 - **长叙事与分支对话（Markdown + YAML Frontmatter）**：
-  - `剧情库/魔神任务/<章节>/*.md`：顶部统一提供 YAML Frontmatter（`timeline_order`、`chapter`、`act`、`title`、`region`、`version`、`quest_count`、`characters`、`key_npcs`），配套 `剧情库/魔神任务/index.json` 支持按角色/版本/时间线快速检索；正文保留清晰可读的 Markdown 流程与对话结构。
-  - 传说任务、版本活动及世界观资料将在后续版本分批上线。
+  - `剧情库/魔神任务/<章节>/*.md`：顶部统一提供 YAML Frontmatter（`timeline_order`、`chapter`、`act`、`title`、`region`、`version`、`quest_count`、`characters`、`key_npcs`），配套 `剧情库/魔神任务/index.json`。
+  - `剧情库/版本活动/<大版本>/*.md`：顶部统一提供 YAML Frontmatter（`timeline_order`、`version`、`series`、`title`、`quest_count`、`summary_file`、`characters`、`key_npcs`），配套 `剧情库/版本活动/index.json` 与 `——角色与梗概.md` 渐进摘要。
+  - 传说任务与世界观资料将在后续版本分批上线。
 
 ## 打包下载
 
