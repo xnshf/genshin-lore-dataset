@@ -12,11 +12,13 @@
 ├── CHANGELOG.md
 ├── LICENSE
 ├── 角色档案/
+│   ├── 传说任务索引.json    # 51 份已核验角色传说任务 / 纳塔部族纪闻总索引
 │   └── <角色名>/
 │       ├── 基础档案.json    # 119 名角色的核心属性与简介
 │       ├── 人物故事.json    # 119 名角色的完整人物故事（952 篇）
 │       ├── 语音语料.json    # 119 名角色的好感与战斗语音（8,605 条）
-│       └── 生日邮件.json    # 112 名角色的历年生日邮件与附件（455 封）
+│       ├── 生日邮件.json    # 112 名角色的历年生日邮件与附件（455 封）
+│       └── 传说任务/*.md    # 48 名角色的 51 份传说任务 / 部族纪闻（带 YAML Frontmatter）
 └── 剧情库/
     ├── 魔神任务/
     │   ├── index.json       # 47 篇已核验魔神任务的元数据与时间线总索引
@@ -38,7 +40,8 @@
 - **长叙事与分支对话（Markdown + YAML Frontmatter）**：
   - `剧情库/魔神任务/<章节>/*.md`：顶部统一提供 YAML Frontmatter（`timeline_order`、`chapter`、`act`、`title`、`region`、`version`、`quest_count`、`characters`、`key_npcs`），配套 `剧情库/魔神任务/index.json`。
   - `剧情库/版本活动/<大版本>/*.md`：顶部统一提供 YAML Frontmatter（`timeline_order`、`version`、`series`、`title`、`quest_count`、`summary_file`、`characters`、`key_npcs`），配套 `剧情库/版本活动/index.json` 与 `——角色与梗概.md` 渐进摘要。
-  - 传说任务与世界观资料将在后续版本分批上线。
+  - `角色档案/<角色名>/传说任务/*.md`：顶部统一提供 YAML Frontmatter（`quest_subtype`、`character`、`region`、`chapter`、`act`、`title`、`quest_count`、`characters`、`key_npcs`），配套 `角色档案/传说任务索引.json`；纳塔角色对应部族纪闻已标注 `quest_subtype: tribal_chronicle`。
+  - 世界观资料及其他角色模块将在后续版本分批上线。
 
 ## 打包下载
 
